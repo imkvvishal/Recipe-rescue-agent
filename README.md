@@ -5,7 +5,7 @@
 [![Vite](https://img.shields.io/badge/Vite-6-646cff?logo=vite&logoColor=white)](https://vite.dev/)
 [![Google Gemini](https://img.shields.io/badge/AI-Google%20Gemini-8e75b2?logo=googlegemini&logoColor=white)](https://ai.google.dev/)
 
-**Author:** [@imkvvishal](https://github.com/imkvvishal) · **Repository:** [github.com/imkvvishal/Recipe-rescue-agent](https://github.com/imkvvishal/Recipe-rescue-agent)
+
 
 Turn the ingredients you already have into a practical recipe, with allergy-aware suggestions, estimated nutrition, and ideas for reducing food waste.
 
